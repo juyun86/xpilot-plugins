@@ -3340,3 +3340,12 @@ msgstr "预测前车加减速，保留巡航、模型与急刹约束。可选前
 
 msgid "预测跟车 · 1.0"
 msgstr "预测跟车 1.0"
+
+msgid "Tesla EAP Coexist"
+msgstr "EAP/泊车共存模式"
+
+msgid "Yielding to Tesla"
+msgstr "已让出控制权给原车"
+
+msgid "Disengage stock assist before re-engaging"
+msgstr "请先退出原车辅助驾驶，再重新接合"
